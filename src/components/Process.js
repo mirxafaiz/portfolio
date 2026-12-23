@@ -70,14 +70,14 @@ export default function Process() {
             ))}
           </ul>
 
-          <div className="relative grid w-full place-items-center motion-reduce:gap-12">
+          <div className="relative grid w-full min-w-0 grid-cols-[minmax(0,1fr)] place-items-center motion-reduce:gap-12">
             {processSteps.map((s, i) => {
               const offset = i - step;
               return (
                 <div
                   key={s.word}
                   aria-hidden={i !== step}
-                  className="col-start-1 row-start-1 text-center transition-all duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:!col-auto motion-reduce:!row-auto motion-reduce:!translate-y-0 motion-reduce:!opacity-100 motion-reduce:!blur-none"
+                  className="col-start-1 row-start-1 w-full text-center transition-all duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:!col-auto motion-reduce:!row-auto motion-reduce:!translate-y-0 motion-reduce:!opacity-100 motion-reduce:!blur-none"
                   style={{
                     transform: `translateY(${offset * 60}%) scale(${offset === 0 ? 1 : 0.9})`,
                     opacity: offset === 0 ? 1 : 0,
@@ -87,8 +87,8 @@ export default function Process() {
                   <p className="eyebrow mb-4">
                     <span className="text-lime">{s.index}</span> / {s.kicker}
                   </p>
-                  <p className="mega chrome text-[19vw] md:text-[13vw]">{s.word}</p>
-                  <p className="mx-auto mt-5 max-w-md text-base text-paper/65 md:text-lg">{s.line}</p>
+                  <p className="mega chrome text-[16vw] md:text-[13vw]">{s.word}</p>
+                  <p className="mx-auto mt-5 max-w-md px-2 text-base text-paper/65 md:text-lg">{s.line}</p>
                 </div>
               );
             })}

@@ -21,7 +21,7 @@ export default function FloatingCta() {
       href="#contact"
       tabIndex={show ? 0 : -1}
       aria-hidden={!show}
-      className={`glow-lime fixed bottom-5 right-5 z-40 flex items-center gap-3 rounded-full bg-ink/90 p-2 text-sm md:pr-5 font-semibold backdrop-blur transition-all duration-500 md:bottom-7 md:right-7 ${
+      className={`glow-lime fixed bottom-5 right-5 z-40 hidden items-center md:flex gap-3 rounded-full bg-ink/90 p-2 text-sm md:pr-5 font-semibold backdrop-blur transition-all duration-500 md:bottom-7 md:right-7 ${
         show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-6 opacity-0"
       }`}
     >

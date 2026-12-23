@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-2">
           <div>
             <p className="mb-3 text-sm text-paper/55">Connect with me</p>
-            <a href={`mailto:${site.email}`} className="link-sweep inline-block text-[clamp(22px,3.3vw,44px)] font-medium tracking-[-0.03em]">
+            <a href={`mailto:${site.email}`} className="link-sweep inline-block py-2 text-[clamp(22px,3.3vw,44px)] font-medium tracking-[-0.03em]">
               {site.email.split("@")[0]}
               <wbr />@{site.email.split("@")[1]}
             </a>
@@ -42,7 +42,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <p className="mega chrome mt-16 select-none whitespace-nowrap text-center text-[15.5vw] leading-[0.78]" aria-hidden="true">
+      <p className="mega chrome mt-16 select-none whitespace-nowrap pb-[0.06em] text-center text-[15.5vw] leading-[0.9]" aria-hidden="true">
         Mirza Faiz
       </p>
 
